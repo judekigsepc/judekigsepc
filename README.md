@@ -4,7 +4,7 @@
 Welcome to my GitHub profile! I'm an **unstoppable tech enthusiast** and **software developer** from Uganda 🇺🇬, driven by a deep passion for solving problems with technology. Every project I work on is an opportunity to learn, innovate, and make an impact.  
 
 ### 🔭 What I'm Working On  
-- ⚙️ Building a highly customisable **School Management System**  with ai features and real time functionality 
+- ⚙️ Building a  **Clinic and pharmacy system** for small african clinics and pharmacies
 - 🚀 Learning **Golang**
 - 🚀 Working on **THE WORKTANK PROJECT**
 
